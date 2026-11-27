@@ -1,0 +1,5 @@
+Stroke animations use Hanzi Writer (https://github.com/chanind/hanzi-writer), MIT licence.
+Stroke data comes from Make Me a Hanzi (https://github.com/skishore/makemeahanzi), derived from fonts by
+Arphic Technology and distributed under the Arphic Public License:
+https://github.com/skishore/makemeahanzi/blob/master/APL/english/ARPHICPL.TXT
+Twelve written-Cantonese characters were assembled from parts of that data for this app.
