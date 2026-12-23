@@ -3,3 +3,9 @@ Stroke data comes from Make Me a Hanzi (https://github.com/skishore/makemeahanzi
 Arphic Technology and distributed under the Arphic Public License:
 https://github.com/skishore/makemeahanzi/blob/master/APL/english/ARPHICPL.TXT
 Twelve written-Cantonese characters were assembled from parts of that data for this app.
+
+jyutping-v1.js is ToJyutping (https://github.com/CanCLID/to-jyutping), BSD 2-Clause licence, included in the file.
+wordlist-v1.js is made from CC-CEDICT (https://cc-cedict.org), shortened and edited, with some entries added.
+It is shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+s2t-v1.js is opencc-js (https://github.com/nk2028/opencc-js), MIT licence, with conversion data from
+OpenCC (https://github.com/BYVoid/OpenCC), Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
