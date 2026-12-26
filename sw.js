@@ -1,5 +1,5 @@
 /* Keeps the app available offline. BUILD changes with every release, so each release installs a fresh copy. */
-const BUILD = 'L18.20261226-185623';
+const BUILD = 'L18.20261226-190049';
 const C = 'canto-app';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
